@@ -1,4 +1,4 @@
 
-<img src='https://upload.wikimedia.org/wikipedia/commons/7/7e/Knowledge_Is_Human_Homepage_Animated_Banner.gif'>
+<img src='https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c43df9e9-7cf9-486f-b650-624a47790895/ddc9m3n-10ab2bfe-1d12-4e01-8e83-9fd966fd775c.png/v1/fill/w_1191,h_671,q_70,strp/deathrosa_bus_station_by_1tzah_ddc9m3n-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTA3MCIsInBhdGgiOiJcL2ZcL2M0M2RmOWU5LTdjZjktNDg2Zi1iNjUwLTYyNGE0Nzc5MDg5NVwvZGRjOW0zbi0xMGFiMmJmZS0xZDEyLTRlMDEtOGU4My05ZmQ5NjZmZDc3NWMucG5nIiwid2lkdGgiOiI8PTE5MDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.6w7lvyAqv3_xTmwyFnwGcpmnZCW6W-yH7IEwqAsMHRs'>
 
 * ### [Documento de Requisitos](https://github.com/laikeuaat/Sistema-Estoque/wiki/Documento-de-Requisitos)
